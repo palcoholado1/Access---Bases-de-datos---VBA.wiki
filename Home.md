@@ -1,0 +1,1 @@
+Welcome to th[http://www.maximoaccess.com/](http://www.maximoaccess.com/)e Access---Bases-de-datos---VBA wiki!ccdd# * 1. > 
